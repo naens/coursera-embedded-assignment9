@@ -4,7 +4,7 @@
 #
 ##############################################################
 
-AESDCHAR_VERSION = 'cc83862f88f74665adabd15a0805691b81ce6cbd'
+AESDCHAR_VERSION = '277345b7f54cc1c63c28fbe4722a53102abdb907'
 AESDCHAR_SITE = 'git@github.com:naens/coursera-embedded-assignment8.git'
 AESDCHAR_SITE_METHOD = git
 AESDCHAR_GIT_SUBMODULES = YES
